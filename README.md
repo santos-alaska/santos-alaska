@@ -2,11 +2,10 @@
 
 [💼 LinkedIn](https://www.linkedin.com/in/chukwuka-nwachukwu-156a65239/) • [🐦 X (Twitter)](https://x.com/chuks_jay6)
 
-<img width="719" height="793" alt="image" src="https://github.com/user-attachments/assets/7c70a46d-2109-4679-acea-991fe114666d" />
 
+I'm a **DevOps Engineer** — building and automating reliable systems, CI/CD pipelines, and cloud infrastructure.
 
-
-I'm a **Software Engineer** with a focus on **DevOps** — building and automating reliable systems, CI/CD pipelines, and cloud infrastructure.
+I'm also a **Software Engineer** — I build websites.
 
 I'm passionate about clean architecture, developer tooling, and continuous learning.
 
